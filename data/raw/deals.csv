@@ -1,0 +1,9 @@
+deal_id,portfolio_company_id,deal_name,deal_stage,deal_amount_usd,deal_date,lead_partner,sector
+D-1001,PC-001,Brightline Buyout,closed,185000000,2019-03-14,S. Novak,Industrials
+D-1002,PC-002,Meridian Growth Investment,closed,90000000,2020-07-01,,Healthcare
+D-1003,PC-003,Northfield Recapitalization,exited,210000000,2018-11-20,R. Chen,Fintech
+D-1004,PC-004,Cascade Growth Round,closed,60000000,2021-02-09,R. Chen,Technology
+D-1004,PC-004,Cascade Growth Round,closed,60000000,2021-02-09,R. Chen,Technology
+D-1005,PC-005,Alden Carveout,pending,40000000,2017-05-30,S. Novak,Industrials
+D-1006,PC-006,Solace Platform Acquisition,closd,75000000,2022-01-18,A. Osei,Consumer
+D-1007,PC-999,Ghost Deal,closed,15000000,2023-06-01,A. Osei,Unknown

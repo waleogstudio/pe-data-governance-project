@@ -1,0 +1,10 @@
+rule_name,dimension,domain,records_checked,records_failed,fail_rate_pct
+completeness_lead_partner,Completeness,deals,8,1,12.5
+completeness_ebitda,Completeness,financials,6,1,16.7
+uniqueness_deal_id,Uniqueness,deals,8,1,12.5
+uniqueness_company_identity,Uniqueness / MDM,portfolio_companies,7,1,14.3
+validity_deal_stage,Validity,deals,8,1,12.5
+consistency_country_naming,Consistency,portfolio_companies,7,2,28.6
+referential_integrity_deal_company,Referential Integrity,deals,8,1,12.5
+accuracy_negative_revenue,Accuracy,financials,6,1,16.7
+completeness_commitment_amount,Completeness,investors,4,1,25.0

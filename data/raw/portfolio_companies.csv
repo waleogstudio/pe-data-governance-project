@@ -1,0 +1,8 @@
+company_id,company_name,sector,hq_country,ownership_pct,investment_date,status
+PC-001,Brightline Logistics,Industrials,United States,62.0,2019-03-14,active
+PC-002,Meridian Health Group,Healthcare,USA,45.0,2020-07-01,active
+PC-003,Northfield Payments,Fintech,United Kingdom,71.0,2018-11-20,exited
+PC-004,Cascade Software Inc,Technology,U.S.,33.0,2021-02-09,active
+PC-004B,Cascade Software,Technology,United States,33.0,2021-02-09,active
+PC-005,Alden Materials Co,Industrials,Germany,,2017-05-30,active
+PC-006,Solace Consumer Brands,Consumer,France,55.0,2022-01-18,active

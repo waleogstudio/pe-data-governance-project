@@ -1,0 +1,5 @@
+investor_id,investor_name,investor_type,commitment_amount_usd,fund_id
+INV-01,Highland State Pension Fund,Pension Fund,150000000.0,FUND-VII
+INV-02,Larkspur Family Office,Family Office,25000000.0,FUND-VII
+INV-03,Union Sovereign Wealth,Sovereign Wealth Fund,300000000.0,FUND-VIII
+INV-04,Coastal Endowment Trust,Endowment,,FUND-VIII
